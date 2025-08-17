@@ -1,0 +1,28 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci
+      - run: npm run lint
+      - run: node tools/check-import-graph.js
+      - run: npm run build
+      - run: npx playwright install --with-deps
+      - run: npm run start & npx wait-on http://localhost:3000
+      - run: npx playwright test
+  lighthouse:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci
+      - run: npm run build && npm run start & npx wait-on http://localhost:3000
+      - run: npx lhci autorun --collect.url=http://localhost:3000/ --collect.url=http://localhost:3000/blog/example --assert.preset=lighthouse:recommended --assert.assertionsPath=./lighthouse-budget.json

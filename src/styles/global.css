@@ -1,0 +1,32 @@
+/* Kill badges/watermarks globally */
+.aurora-badge,
+[data-aurora-badge],
+.lovable-badge,
+[data-lovable-badge] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Light/Dark base tokens */
+:root {
+  color-scheme: light dark;
+}
+:root, html, body { min-height: 100%; }
+html.dark {
+  --bg: #0b0b0f;
+  --fg: #eaeaf0;
+}
+html:not(.dark) {
+  --bg: #ffffff;
+  --fg: #0b0b0f;
+}
+body { background: var(--bg); color: var(--fg); }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

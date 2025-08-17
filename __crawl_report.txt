@@ -1,0 +1,6 @@
+Pages: 15
+Assets: 46
+404s: 3
+404: https://fonts.gstatic.com/s/playfairdisplay/v37/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDYbmH_XeZgGxq7n84V5A.woff2
+404: https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hiA.woff2
+404: https://lc-copy.lovable.app/src/index.css

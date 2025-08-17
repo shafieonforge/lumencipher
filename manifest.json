@@ -1,0 +1,21 @@
+{
+  "name": "LumenCipher - AI Insurance Solutions",
+  "short_name": "LumenCipher",
+  "description": "Private Fine-Tuned LLM for GCC Insurance Companies",
+  "theme_color": "#1e40af",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/lovable-uploads/2608678b-e134-4fc8-995f-3ba061fa90a7.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "finance", "productivity"],
+  "lang": "en"
+}
